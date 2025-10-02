@@ -1,0 +1,37 @@
+[
+  {
+    "id": "d0b08591-de50-4c44-aeec-317ce102a44d",
+    "name": "Agatha Christie",
+    "country": "Inglaterra"
+  },
+  {
+    "id": "5805c85d-8186-4b53-b0b4-668578be7eb1",
+    "name": "Umberto Eco",
+    "country": "Italia"
+  },
+  {
+    "id": "03a476e6-ed42-4952-a482-da6b6ec6a5ba",
+    "name": "J.K. Rowling",
+    "country": "Inglaterra"
+  },
+  {
+    "id": "28f05146-4c4c-4c84-9733-caf1da601b48",
+    "name": "Arthur Conan Doyle",
+    "country": "Escocia"
+  },
+  {
+    "id": "5a94aa39-16d0-4a7a-8ab7-56ba229e206f",
+    "name": "Ernesto Sabato",
+    "country": "Argentina"
+  },
+  {
+    "id": "f64b14b0-b7b3-4945-bb09-0716fa5d1f3a",
+    "name": "Sylvia Plath",
+    "country": "Estados Unidos"
+  },
+  {
+    "id": "606afd1d-454b-42ae-9c1a-3da3f21bc984",
+    "name": "Isabel Allende",
+    "country": "Chile"
+  }
+]
